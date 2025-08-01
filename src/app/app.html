@@ -1,0 +1,26 @@
+<header class="app-header">
+  <div class="header-content">
+    <h1 class="logo">ToDo App</h1>
+  </div>
+</header>
+
+<div class="task-input-wrapper">
+  <input #input type="text" [(ngModel)]="task" placeholder="Add a new task">
+  @if(selectedTaskId !== 0 && input.value){
+    <button (click)="replaceTask()">Update</button>
+  }@else {
+    <button (click)="addTask()">Add</button>
+  }
+</div>
+
+<ul class="task-list">
+  @for(task of taskList; track task.id; let i = $index){
+    <li class="task-item">
+      <span class="task-index">{{ i + 1 }}.</span>
+      <span class="task-text">{{ task.task }}</span>
+      <button class="delete-btn" (click)="deleteTask(task.id)">Delete</button>
+      <button class="update-btn" (click)="updateTask(task.id)">Update</button>
+    </li>
+  }
+</ul>
+

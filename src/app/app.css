@@ -1,0 +1,217 @@
+.task-list {
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+}
+
+/* Input field styling */
+input[type="text"] {
+  width: 100%;
+  max-width: 500px;
+  margin: 2rem auto;
+  display: block;
+  padding: 1rem 1.2rem;
+  font-size: 1.1rem;
+  font-family: 'Poppins', sans-serif;
+
+  background: rgba(255, 255, 255, 0.05);
+  color: #f1f1f1;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  outline: none;
+
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+input[type="text"]::placeholder {
+  color: #888;
+  font-weight: 400;
+  opacity: 0.8;
+}
+
+input[type="text"]:focus {
+  border-color: #6c63ff;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.3);
+}
+
+.task-input-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap; /* stacks on small screens */
+  margin: 2rem auto;
+  max-width: 600px;
+  padding: 0 1rem;
+}
+
+.task-input-wrapper input[type="text"] {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Button styling */
+.task-input-wrapper button {
+  padding: 0.85rem 1.5rem;
+  font-size: 1.05rem;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  background: linear-gradient(135deg, #6c63ff, #8e7fff);
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 14px rgba(108, 99, 255, 0.3);
+}
+
+.task-input-wrapper button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(108, 99, 255, 0.45);
+}
+
+.task-input-wrapper button:active {
+  transform: scale(0.98);
+}
+
+.task-input-wrapper button:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.3);
+}
+
+/* Container UL */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 2rem auto;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Each Task */
+.task-item {
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 1rem 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.task-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+}
+
+/* Index */
+.task-index {
+  font-weight: 500;
+  color: #aaaaaa;
+  margin-right: 1rem;
+  width: 30px;
+  text-align: right;
+}
+
+/* Task Text */
+.task-text {
+  flex: 1;
+  color: #f1f1f1;
+  font-size: 1.1rem;
+  font-family: 'Poppins', sans-serif;
+  word-break: break-word;
+}
+
+/* Delete Button */
+.delete-btn {
+  background: linear-gradient(135deg, #ff4e50, #f9d423);
+  border: none;
+  border-radius: 8px;
+  color: #1a1a1a;
+  padding: 0.6rem 1rem;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 10px rgba(255, 78, 80, 0.3);
+}
+
+.delete-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(255, 78, 80, 0.45);
+}
+
+.delete-btn:active {
+  transform: scale(0.96);
+}
+/* Update Button */
+.update-btn {
+  margin-left: 10px;
+  background: linear-gradient(135deg, #00a2ff, #55f3be);
+  border: none;
+  border-radius: 8px;
+  color: #1a1a1a;
+  padding: 0.6rem 1rem;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 10px rgba(23, 99, 150, 0.295);
+}
+
+.update-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(23, 99, 150, 0.295);
+}
+
+.delete-btn:active {
+  transform: scale(0.96);
+}
+
+/* Header container */
+.app-header {
+  width: 100%;
+  padding: 1.2rem 2rem;
+  background: rgba(255, 255, 255, 0.04);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(6px);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+
+  /* Remove max-width centering */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Remove the container div */
+.header-content {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+/* Logo still looks the same */
+.logo {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #f1f1f1;
+  margin: 0;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+  letter-spacing: 1px;
+}
+
+
+
+
+
